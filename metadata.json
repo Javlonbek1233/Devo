@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Developer Portfolio",
+  "description": "A high-performance interactive developer portfolio featuring neo-cyberpunk design, smooth physics particles, interactive timelines, animated skills, testimonials, blogging, and dark-mode toggling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
